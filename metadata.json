@@ -1,0 +1,15 @@
+{
+  "title": "Random Survey",
+  "desc": "I asked 70 people for a random number and graphed it in p5.js",
+
+  "status": "archived",
+  "version": "v1",
+
+  "date": "8/21/2024",
+
+  "tags": [
+    "javascript",
+    "p5.js",
+    "tinker"
+  ]
+}
